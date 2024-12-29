@@ -1,0 +1,1 @@
+![](https://th.bing.com/th/id/R.9611f6028771a3311b6314832f3f0150?rik=0GyWtbXgF1KIVA&pid=ImgRaw&r=0)`Stategies`
